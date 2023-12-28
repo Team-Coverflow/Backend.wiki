@@ -1,6 +1,8 @@
-Welcome to the CoverFlow wiki!
+## CoverFlow 란?
 
-## 팀원 소개
+## 기술 소개
+
+## 🤗 팀원 소개
 <table>
   <tr>
     <td align="center"><strong>프론트엔드</strong></td>
