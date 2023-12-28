@@ -2,6 +2,7 @@
 - [CoverFlow 란?](https://github.com/CorporationOverFlow/CoverFlow/wiki)
 
 ## 이렇게 일하고 있어요
+- [팀 문화](https://github.com/CorporationOverFlow/CoverFlow/wiki/%ED%8C%80-%EB%AC%B8%ED%99%94)
 
 ## 약속은 꼭 지켜요
 ### 공통
