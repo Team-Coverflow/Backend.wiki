@@ -1,9 +1,9 @@
-## CoverFlow 소개
+## CoverFlow를 소개합니다
 - [CoverFlow 란?](https://github.com/CorporationOverFlow/CoverFlow/wiki)
 
 ## 이렇게 일하고 있어요
 
-## 컨벤션
+## 약속은 꼭 지켜요
 ### 공통
 
 ### 프론트엔드
