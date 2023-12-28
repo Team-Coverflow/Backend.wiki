@@ -9,7 +9,7 @@
 ## 약속은 꼭 지켜요
 ### 공통
 - [Git 브랜치 전략](https://github.com/CorporationOverFlow/CoverFlow/wiki/Team-Rule#-Branch-Strategy)
-- [Commit 컨벤션](https://github.com/CorporationOverFlow/CoverFlow/wiki/Team-Rule#-Commit-Convention)
+- [Commit 컨벤션](https://github.com/CorporationOverFlow/CoverFlow/wiki/Team-Rule#-Commit-Message-Convention)
 - [Issue & PR 작성법](https://github.com/CorporationOverFlow/CoverFlow/wiki/Team-Rule#-Issue--PR-Guide)
 
 ### 프론트엔드
