@@ -8,7 +8,8 @@
 
 ## 약속은 꼭 지켜요
 ### 공통
-- [Git 컨벤션](https://github.com/CorporationOverFlow/CoverFlow/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [Issue 작성 방법](https://github.com/CorporationOverFlow/CoverFlow/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [Pull Request 작성 방법](https://github.com/CorporationOverFlow/CoverFlow/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### 프론트엔드
 
