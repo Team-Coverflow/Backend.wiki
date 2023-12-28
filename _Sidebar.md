@@ -1,5 +1,5 @@
 ## CoverFlow를 소개해요
-- [CoverFlow 란?](https://github.com/CorporationOverFlow/CoverFlow/wiki)
+- [CoverFlow란?](https://github.com/CorporationOverFlow/CoverFlow/wiki)
 
 ## 이렇게 일하고 있어요
 
