@@ -1,6 +1,6 @@
 ## 💡 CoverFlow 란?
     Company/Corporation + OverFlow
-    기업이 넘쳐 흐른다는 뜻입니다
+    기업에 대한 질문과 답변이 넘쳐흐른다는 뜻입니다
 
 
 ## 💻 기술 소개
