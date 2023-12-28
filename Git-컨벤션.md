@@ -1,7 +1,7 @@
 ## 🍕Git & Commit Convention
 ### 형식<br>
-[#이슈번호]type: subject<br>
-body
+    [#이슈번호]type: subject
+    body
 
 - type
     - feat: 기능 추가
@@ -25,9 +25,9 @@ body
 
 ## 🍔 Commit & PR Guide
 
-- 개발 전 Issue 발행 우선
-- Issue는 본인이 감당할 개발의 최소 단위로 발행하기
-- Git Convention을 반드시 지키기
-- 각자 Branch에서 개발 후 dev Branch로 PR하기 (dev, master로 push 금지)
-- PR에 댓글 적극적으로 남기기
-- 최소 한 명 이상의 PR승인이 이루어져야 Merge 가능
+    - 개발 전 Issue 발행 우선
+    - Issue는 본인이 감당할 개발의 최소 단위로 발행하기
+    - Git Convention을 반드시 지키기
+    - 각자 Branch에서 개발 후 dev Branch로 PR하기 (dev, master로 push 금지)
+    - PR에 댓글 적극적으로 남기기
+    - 최소 한 명 이상의 PR승인이 이루어져야 Merge 가능
