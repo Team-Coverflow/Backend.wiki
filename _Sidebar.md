@@ -5,10 +5,11 @@
 
 ## 약속은 꼭 지켜요
 ### 공통
+- [Git 컨벤션](https://github.com/CorporationOverFlow/CoverFlow/wiki/Git-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
 ### 프론트엔드
 
 
 ### 백엔드
-- [BE 코드 컨벤션](https://github.com/CorporationOverFlow/CoverFlow/wiki/BE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
+- [[BE] 코드 컨벤션](https://github.com/CorporationOverFlow/CoverFlow/wiki/BE-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
