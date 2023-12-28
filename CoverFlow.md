@@ -1,18 +1,14 @@
-## CoverFlow 란?
-ㅇ
-ㅇ
-ㅇ
-ㅇ
-ㅇ
+## 💡 CoverFlow 란?
+    Company/Corporation + OverFlow
+    기업이 넘쳐 흐른다는 뜻입니다
 
-## 기술 소개
-ㅋ
-ㅋ
-ㅋ
-ㅋ
-ㅋ
 
-## 🤗 팀원 소개
+## 💻 기술 소개
+### 프론트엔드
+
+### 백엔드
+
+## 🎁 팀원 소개
 <table>
   <tr>
     <td align="center"><strong>프론트엔드</strong></td>
