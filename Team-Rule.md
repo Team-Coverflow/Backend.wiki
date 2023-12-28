@@ -94,9 +94,10 @@
 ### Pull Request 형식
 #### 제목
     [type] - [도메인] 제목
-- type
-  - feature
-  - bug
+    
+    type
+    - feature
+    - bug
 #### 본문
     ## ✨이슈 번호
     <!-- 이슈 번호는 꼭 적어주세요. -->
