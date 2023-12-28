@@ -26,27 +26,26 @@
 src
   └ main
     └ java
-      └ 팀명
-        └ com
-          └ coverflow
-            └ config
-            └ member
-              └ application
-                └ MemberService.java
-              └ domain
-                └ Member.java
-                └ MemberRepository.java
-              └ dto
-                └ request
-                └ response
-              └ exception
-                └ InvalidMemberException.java
-              └ presentation
-                └ MemberController.java
-            └ board
-              └ application
-              └ ...
+      └ com
+        └ coverflow
+          └ config
+          └ member
+            └ application
+              └ MemberService.java
+            └ domain
+              └ Member.java
+              └ MemberRepository.java
+            └ dto
+              └ request
+              └ response
+            └ exception
+              └ InvalidMemberException.java
+            └ presentation
+              └ MemberController.java
+          └ board
+            └ application
             └ ...
+          └ ...
 ```
 - 객체 네이밍은 다음을 따른다.
 ```
