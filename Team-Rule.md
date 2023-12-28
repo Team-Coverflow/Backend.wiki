@@ -69,9 +69,9 @@
     ## 🐾ETC
 #### Bug
     ---
-    name: "[Bug]"
+    name: "[BugFix]"
     about: 버그 관련 이슈
-    title: "[Bug] - [도메인] 제목"
+    title: "[BugFix] - [도메인] 제목"
     labels: ''
     assignees: ''
     ---
@@ -96,8 +96,8 @@
     [type] - [도메인] 제목
     
     type
-    - feature
-    - bug
+    - Feature
+    - BugFix
 #### 본문
     ## ✨이슈 번호
     <!-- 이슈 번호는 꼭 적어주세요. -->
